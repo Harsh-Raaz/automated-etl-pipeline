@@ -1,0 +1,9 @@
+order_id,customer,product,quantity,price,order_date
+1001,Rahul,Laptop,2.0,45000,2026-11-20
+1002,Amit,Mouse,3.0,500,2026/11/20
+1003,Priya,Keyboard,1.0,1200,20-11-2026
+1004,Neha,Monitor,2.0,12000,2026-11-21
+1005,Rahul,Laptop,1.0,45000,2026-11-21
+1006,Aman,Mouse,,500,2026-11-21
+1005,Rahul,Laptop,1.0,45000,2026-11-21
+1007,Karan,Headphones,-1.0,1500,2026-11-22
